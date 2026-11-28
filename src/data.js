@@ -9,7 +9,7 @@ export const profile = {
     "I build Java and Spring Boot services on AWS that move, match and search large volumes of data.",
   linkedin: "https://www.linkedin.com/in/siva-jyothika-oguri-2b44a9252/",
   github: "https://github.com/sivajyothika",
-  photo: "source/Jyothiks_portfolio_photo.jpeg", // optional: put your photo in the public folder and write its path, e.g. "/me.jpg"
+  photo: "/Jyothiks_portfolio_photo.jpeg", // optional: put your photo in the public folder and write its path, e.g. "/me.jpg"
   email: "sivajyothika8@gmail.com", // optional: your email, shown as a fallback link
   // Free form backend: create a form at https://formspree.io (or web3forms.com),
   // then paste its URL here, e.g. "https://formspree.io/f/abcdwxyz".
